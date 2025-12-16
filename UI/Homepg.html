@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Go - AMS</title>
+    <link rel="stylesheet" href="Homepg.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="#" class="nav-item">Home</a>
+            <div class="dropdown nav-item">
+                <button class="dropbtn">My Profile</button>
+                <div class="dropdown-content">
+                    <a href="#">View Profile</a>
+                    <a href="#">Edit Profile</a>
+                </div>
+            </div>
+            <div class="dropdown nav-item">
+                <button class="dropbtn">My Trips</button>
+                <div class="dropdown-content">
+                    <a href="#" onclick="showTrips('upcoming')">Upcoming</a>
+                    <a href="#" onclick="showTrips('cancelled')">Cancelled</a>
+                    <a href="#" onclick="showTrips('completed')">Completed</a>
+                </div>
+            </div>
+            <a href="login.html" class="nav-item">Logout</a>
+        </div>
+        <div class="nav-right">
+            <span id="welcome-text">Welcome Ramya!!!</span>
+        </div>
+    </nav>
+
+    <!-- Title -->
+    <header class="title">
+        <h1>Welcome to Easy Go - AMS</h1>
+    </header>
+
+    <!-- Search Form -->
+    <section class="search-section">
+        <form id="searchForm">
+            <label for="from">From:</label>
+            <select id="from" name="from">
+                <option value="Chennai">Chennai</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Mumbai">Mumbai</option>
+            </select>
+
+            <label for="to">To:</label>
+            <select id="to" name="to">
+                <option value="Bangalore">Bangalore</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Delhi">Delhi</option>
+            </select>
+
+            <label for="departure">Departure Date:</label>
+            <input type="date" id="departure" name="departure">
+
+            <label for="travellers">No of Travellers:</label>
+            <input type="number" id="travellers" name="travellers" min="1">
+
+            <label for="class">Class:</label>
+            <select id="class" name="class">
+                <option value="Economy">Economy</option>
+                <option value="Executive">Executive</option>
+                <option value="Business">Business</option>
+            </select>
+
+            <button type="submit">Search</button>
+        </form>
+    </section>
+
+    <!-- Trips Table -->
+    <section class="trips-section" id="tripsSection">
+        <table id="tripsTable">
+            <thead>
+                <tr>
+                    <th>Flight Name</th>
+                    <th>Origin</th>
+                    <th>Destination</th>
+                    <th>Travel Date</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Dynamic rows will be inserted here -->
+            </tbody>
+        </table>
+    </section>
+
+    <script src="Homepg.js"></script>
+</body>
+</html>

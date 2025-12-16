@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyGo - AMS Login</title>
+    <!-- Boxicons CSS -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Login_style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>EasyGo - AMS</h2>
+        <div id="error" class="error-msg"></div>
+        <div class="input-group">
+            <i class='bx bxs-user'></i>
+            <input type="text" id="userid" placeholder="User Id">
+        </div>
+        <div class="input-group">
+            <i class='bx bxs-lock'></i>
+            <input type="password" id="password" placeholder="Password">
+        </div>
+        <button onclick="login()">Login</button>
+        <p class="register-link">New User? <span onclick="register()">Register Yourself</span></p>
+    </div>
+
+    <!-- External JS -->
+    <script src="Login_script.js"></script>
+
+    <!-- Inline JS for register redirect -->
+    <script>
+        function register() {
+            window.location.href = "Passenger_reg.html";
+        }
+        function login() {
+            window.location.href = "Homepg.html";
+        }
+    </script>
+</body>
+</html>
